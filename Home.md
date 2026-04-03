@@ -1,1 +1,1 @@
-Welcome to the Telescope-project-Website wiki!
+Welcome to the Astra Project wiki!
