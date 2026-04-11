@@ -1,7 +1,3 @@
-# Getting Started
-
-This page covers a clean local development setup.
-
 ## Requirements
 
 - Python 3.11 or newer
