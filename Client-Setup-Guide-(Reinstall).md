@@ -1,6 +1,6 @@
-# ASTRA Client Quick Setup
+# ASTRA Client reinstall
 
-Use this guide when you receive the client as a zip file containing:
+Use this guide if you wish to reinstall the client software.
 
 - `config/`
 - `core/`
