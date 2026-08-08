@@ -1,4 +1,4 @@
-ASTRA is a Flask application that combines web pages, APIs, astronomy calculations, and realtime telescope communication.
+SELENO is a Flask application that combines web pages, APIs, astronomy calculations, and realtime telescope communication.
 
 ## High-Level Components
 
