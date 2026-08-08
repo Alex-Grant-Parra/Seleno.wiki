@@ -1,4 +1,4 @@
-# ASTRA LED Guide
+# SELENO LED Guide
 
 The board LED is reserved for debugging only. The status manager and app logic should use these LEDs instead:
 
