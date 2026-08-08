@@ -1,6 +1,6 @@
-# ASTRA Wiki
+# SELENO Wiki
 
-This wiki explains each major part of the ASTRA project.
+This wiki explains each major part of the SELENO project.
 
 ## Read First
 
